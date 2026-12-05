@@ -1,6 +1,6 @@
 {
   "name": "clerc-plugin-mcp",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Turn a clerc CLI into an MCP server",
   "keywords": [
     "clerc",
