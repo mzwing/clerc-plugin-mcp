@@ -1,0 +1,25 @@
+ignoreWorkspaceRootCheck: true
+shellEmulator: true
+strictPeerDependencies: false
+trustPolicy: no-downgrade
+
+catalog:
+  typescript: npm:typescript-native-bridge@^6.0.3-bridge.18.tsgo.7.0.2
+
+overrides:
+  typescript: 'catalog:'
+minimumReleaseAgeExclude:
+  - '@vitest/mocker@5.0.3'
+  - '@vitest/spy@5.0.3'
+  - vitest@5.0.3
+permissions:
+  tsdown:
+    skills: true
+skills:
+  dirs:
+    - .agent/skills
+    - .agents/skills
+    - .claude/skills
+    - .cursor/skills
+    - .gemini/skills
+    - .github/skills
